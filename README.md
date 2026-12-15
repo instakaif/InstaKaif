@@ -1,16 +1,75 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**instakaif/InstaKaif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# InstaKaif
 
-Here are some ideas to get you started:
+**Instagram без лишнего. Полный контроль.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Модифицированный клиент Instagram для Android с расширенной приватностью, загрузкой медиа в максимальном качестве, блокировкой рекламы и нативным интерфейсом.
+
+[![Android](https://img.shields.io/badge/Android-9.0%2B%20(API%2028)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
+[![Base](https://img.shields.io/badge/Instagram%20Base-460.0.0.0.42-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](#)
+[![Release](https://img.shields.io/github/v/release/instakaif/InstaKaif?style=for-the-badge&color=blue)](https://github.com/instakaif/InstaKaif/releases/latest)
+
+[Скачать APK](https://github.com/instakaif/InstaKaif/releases/latest) · [Возможности](#-возможности) · [Как открыть настройки](#-как-открыть-настройки) · [FAQ](#-faq)
+
+</div>
+
+---
+
+## ✨ Возможности
+
+- **Приватность в Direct** — *Нечиталка* и *Неписалка* отключают отчёты о прочтении и индикатор набора текста.
+- **Оффлайн-режим** — не обновляет статус «В сети» и время последнего посещения.
+- **Анонимный просмотр** — просмотр Stories и Live без попадания в списки просмотров.
+- **Скачивание медиа** — нативная кнопка загрузки Reels, фото и каруселей под постами и в меню Reels (сохранение в `Download/InstaKaif`).
+- **Максимальное качество** — принудительный запрос наилучшего битрейта и разрешения.
+- **Блокировка рекламы** — отключает рекламные вставки в ленте, Stories и Reels.
+- **Чистый Reels** — позволяет убрать кнопки «Сохранить» и «Репост» с панели видео.
+- **Параллельная установка** — работает независимо от официального клиента Instagram.
+
+---
+
+## 📲 Установка
+
+1. Перейдите на страницу [Releases](https://github.com/instakaif/InstaKaif/releases/latest) и скачайте универсальный `.apk`.
+2. Установите APK на устройство (при необходимости разрешите установку из неизвестных источников).
+3. Войдите в аккаунт как обычно.
+
+> **Системные требования:** Android 9.0 (API 28) и выше.  
+> **База:** Instagram `460.0.0.0.42`.
+
+---
+
+## ⚙️ Как открыть настройки
+
+1. Откройте приложение и авторизуйтесь.
+2. Нажмите **5 раз подряд** на иконку домика (**Главная / Home**) в нижней панели навигации.
+3. Откроется меню **Kaif Settings** — включайте нужные тумблеры, изменения применяются сразу.
+
+---
+
+## ❓ FAQ
+
+<details>
+<summary>Можно ли установить InstaKaif рядом с официальным Instagram?</summary>
+
+Да, InstaKaif не конфликтует с оригинальным приложением и работает параллельно.
+</details>
+
+<details>
+<summary>Куда сохраняются скачанные фото и видео?</summary>
+
+Все файлы сохраняются во внутреннюю память телефона в папку `Download/InstaKaif`.
+</details>
+
+<details>
+<summary>Как открыть меню настроек мода?</summary>
+
+Нажмите 5 раз подряд на вкладку «Главная» (иконку домика) в нижней панели навигации.
+</details>
+
+---
+
+## ⚠️ Дисклеймер
+
+InstaKaif — неофициальная модификация клиента. Все права на бренд и торговые марки принадлежат их законным владельцам.
